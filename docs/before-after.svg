@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="1520" height="632" viewBox="0 0 1520 632" version="1.1" id="svg50" sodipodi:docname="before-after_006.svg" inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)">
+  <sodipodi:namedview id="namedview50" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="1.1664474" inkscape:cx="760.42865" inkscape:cy="285.05358" inkscape:window-width="2560" inkscape:window-height="1411" inkscape:window-x="-9" inkscape:window-y="-9" inkscape:window-maximized="1" inkscape:current-layer="svg50"/>
+  <defs id="defs24">
+    <linearGradient id="v" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4f63" id="stop1"/>
+      <stop offset="0.55" stop-color="#26323f" id="stop2"/>
+      <stop offset="1" stop-color="#151a21" id="stop3"/>
+    </linearGradient>
+    <radialGradient id="g1">
+      <stop offset="0" stop-color="#d98c4a" stop-opacity=".55" id="stop4"/>
+      <stop offset="1" stop-color="#d98c4a" stop-opacity="0" id="stop5"/>
+    </radialGradient>
+    <radialGradient id="g2">
+      <stop offset="0" stop-color="#5a8f7b" stop-opacity=".5" id="stop6"/>
+      <stop offset="1" stop-color="#5a8f7b" stop-opacity="0" id="stop7"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".7" stop-color="#000" stop-opacity="0" id="stop8"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".6" id="stop9"/>
+    </linearGradient>
+    <clipPath id="c">
+      <rect width="700" height="456" rx="12" id="rect9"/>
+    </clipPath>
+    <g id="scene">
+      <g clip-path="url(#c)" id="g15">
+        <rect width="700" height="456" fill="url(#v)" id="rect10"/>
+        <circle cx="150" cy="120" r="170" fill="url(#g1)" id="circle10"/>
+        <circle cx="520" cy="300" r="220" fill="url(#g2)" id="circle11"/>
+        <path d="M0 300 L120 210 L210 270 L330 170 L470 290 L600 220 L700 280 L700 394 L0 394Z" fill="#10151b" opacity=".7" id="path11" transform="translate(0,62)"/>
+        <rect width="700" height="456" fill="url(#shade)" id="rect11"/>
+        <rect x="12" y="414" width="676" height="3" fill="#ffffff" opacity=".3" id="rect12"/>
+        <rect x="12" y="414" width="210" height="3" fill="#ff0033" id="rect13"/>
+        <circle cx="222" cy="415.5" r="6" fill="#ff0033" id="circle13"/>
+        <rect x="18" y="428" width="4" height="14" fill="#fff" id="rect14"/>
+        <rect x="27" y="428" width="4" height="14" fill="#fff" id="rect15"/>
+      </g>
+      <rect x="377" y="470" width="160" height="46" rx="23" fill="#272727" id="rect16"/>
+      <rect x="458" y="480" width="1" height="26" fill="#ffffff" opacity=".2" id="rect17"/>
+      <path transform="translate(393,481)" d="M9 21h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.58 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2zM9 9l4.34-4.34L12 10h9v2l-3 7H9V9zM1 9h4v12H1z" fill="#f1f1f1" id="path17"/>
+      <path transform="translate(486,481) rotate(180 12 12)" d="M9 21h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.58 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2zM9 9l4.34-4.34L12 10h9v2l-3 7H9V9zM1 9h4v12H1z" fill="#f1f1f1" id="path18"/>
+      <rect x="546" y="470" width="46" height="46" rx="23" fill="#272727" id="rect18"/>
+      <path transform="translate(557,481)" d="M14 5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11V5z" fill="none" stroke="#f1f1f1" stroke-width="1.8" stroke-linejoin="round" id="path19"/>
+      <rect x="600" y="470" width="46" height="46" rx="23" fill="#4a4a4a" id="rect19"/>
+      <rect x="598" y="468" width="50" height="50" rx="25" fill="none" stroke="#f1f1f1" stroke-width="2" id="rect20"/>
+      <path transform="translate(611,481)" d="M6.5 3.5h11v17l-5.5-3.8-5.5 3.8z" fill="none" stroke="#f1f1f1" stroke-width="2" stroke-linejoin="round" id="path20"/>
+      <rect x="654" y="470" width="46" height="46" rx="23" fill="#272727" id="rect21"/>
+      <circle cx="670" cy="493" r="2.3" fill="#f1f1f1" id="circle21"/>
+      <circle cx="677" cy="493" r="2.3" fill="#f1f1f1" id="circle22"/>
+      <circle cx="684" cy="493" r="2.3" fill="#f1f1f1" id="circle23"/>
+    </g>
+    <linearGradient id="nb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#484848" id="stop23"/>
+      <stop offset="1" stop-color="#3d3d3d" id="stop24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1520" height="632" fill="#0f0f0f" id="rect24"/>
+  <text x="390" y="38" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="26" fill="#aaaaaa" text-anchor="middle" id="text24" style="fill:#f1f1f1;fill-opacity:1">Before</text>
+  <use href="#scene" xlink:href="#scene" x="40" y="70" id="use24"/>
+  <text x="86" y="510" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#f1f1f1" id="text25">3:12 / 10:45</text>
+  <text x="464" y="568" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="14" fill="#f1f1f1" id="text26">12K</text>
+  <g transform="translate(279,158)" id="g36">
+    <rect width="451" height="374" rx="14" fill="#282828" id="rect26"/>
+    <text x="17" y="33" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="19" font-weight="700" fill="#f1f1f1" letter-spacing="-0.3" id="text27">Save to...</text>
+    <rect x="22" y="63" width="51" height="7" rx="2" fill="#555" id="rect27"/>
+    <rect x="16" y="66" width="63" height="39" rx="4" fill="#5c6e8c" id="rect28"/>
+    <path d="M41 78v16l14-8z" fill="#f0f0f0" id="path28"/>
+    <text x="94" y="77" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text28">Watch later</text>
+    <text x="94" y="101" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text29">Private</text>
+    <path transform="translate(410,73)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path29"/>
+    <rect x="22" y="124" width="51" height="7" rx="2" fill="#555" id="rect29"/>
+    <rect x="16" y="127" width="63" height="39" rx="4" fill="#78608c" id="rect30"/>
+    <path d="M41 139v16l14-8z" fill="#f0f0f0" id="path30"/>
+    <text x="94" y="138" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text30">Playlist 1</text>
+    <text x="94" y="162" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text31">Private</text>
+    <path transform="translate(410,134)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="#7a7a7a" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path31"/>
+    <rect x="22" y="185" width="51" height="7" rx="2" fill="#555" id="rect31"/>
+    <rect x="16" y="188" width="63" height="39" rx="4" fill="#58806c" id="rect32"/>
+    <path d="M41 200v16l14-8z" fill="#f0f0f0" id="path32"/>
+    <text x="94" y="199" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text32">Playlist 2</text>
+    <text x="94" y="223" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text33">Private</text>
+    <path transform="translate(410,195)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path33"/>
+    <rect x="22" y="246" width="51" height="7" rx="2" fill="#555" id="rect33"/>
+    <rect x="16" y="249" width="63" height="39" rx="4" fill="#967054" id="rect34"/>
+    <path d="M41 261v16l14-8z" fill="#f0f0f0" id="path34"/>
+    <text x="94" y="260" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text34">Playlist 3</text>
+    <text x="94" y="284" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text35">Private</text>
+    <path transform="translate(410,256)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path35"/>
+    <rect x="0" y="303" width="451" height="1" fill="#535353" id="rect35"/>
+    <rect x="12.5" y="317.5" width="425" height="45" rx="22.5" fill="url(#nb)" stroke="#555" stroke-width="1" id="rect36"/>
+    <path d="M178 330.5v18M169 339.5h18" stroke="#aaaaaa" stroke-width="2" id="path36"/>
+    <text x="199" y="345" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="15.5" font-weight="700" fill="#f1f1f1" id="text36">New playlist</text>
+  </g>
+  <path transform="translate(668,568)" d="M0 0V22L6 16L10 26L14 24L10 15H17Z" fill="#fff" stroke="#000" stroke-width="1" stroke-linejoin="round" id="path37"/>
+  <text x="1130" y="38" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="26" fill="#f1f1f1" text-anchor="middle" id="text37">After</text>
+  <use href="#scene" xlink:href="#scene" x="780" y="70" id="use37"/>
+  <text x="826" y="510" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#f1f1f1" id="text38">3:12 / 10:45</text>
+  <text x="1204" y="568" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="14" fill="#f1f1f1" id="text39">12K</text>
+  <g transform="translate(1019,96)" id="g49">
+    <rect width="451" height="436" rx="18" fill="#282828" id="rect39"/>
+    <text x="17" y="33" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="19" font-weight="700" fill="#f1f1f1" letter-spacing="-0.3" id="text40">Save to...</text>
+    <rect x="17.5" y="58.5" width="415" height="44" rx="22" fill="#333333" stroke="#5c5c5c" stroke-width="1" id="rect40"/>
+    <circle cx="44" cy="78" r="7.5" fill="none" stroke="#f1f1f1" stroke-width="2.2" id="circle40"/>
+    <path d="M49.5 83.5l5.5 5.5" stroke="#f1f1f1" stroke-width="2.4" stroke-linecap="round" id="path40"/>
+    <rect x="70" y="71" width="1.2" height="20" fill="#f1f1f1" id="rect41"/>
+    <text x="72" y="86" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16.5" fill="#aaaaaa" id="text41">Search playlists</text>
+    <rect x="22" y="124" width="51" height="7" rx="2" fill="#555" id="rect42"/>
+    <rect x="16" y="127" width="63" height="39" rx="4" fill="#5c6e8c" id="rect43"/>
+    <path d="M41 139v16l14-8z" fill="#f0f0f0" id="path43"/>
+    <text x="94" y="138" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text43">Watch later</text>
+    <text x="94" y="162" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text44">Private</text>
+    <path transform="translate(410,134)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path44"/>
+    <rect x="22" y="185" width="51" height="7" rx="2" fill="#555" id="rect44"/>
+    <rect x="16" y="188" width="63" height="39" rx="4" fill="#78608c" id="rect45"/>
+    <path d="M41 200v16l14-8z" fill="#f0f0f0" id="path45"/>
+    <text x="94" y="199" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text45">Playlist 1</text>
+    <text x="94" y="223" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text46">Private</text>
+    <path transform="translate(410,195)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="#7a7a7a" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path46"/>
+    <rect x="22" y="246" width="51" height="7" rx="2" fill="#555" id="rect46"/>
+    <rect x="16" y="249" width="63" height="39" rx="4" fill="#58806c" id="rect47"/>
+    <path d="M41 261v16l14-8z" fill="#f0f0f0" id="path47"/>
+    <text x="94" y="260" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text47">Playlist 2</text>
+    <text x="94" y="284" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text48">Private</text>
+    <path transform="translate(410,256)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path48"/>
+    <g id="row4" transform="translate(0,61)"><rect x="22" y="246" width="51" height="7" rx="2" fill="#555" id="rect33-after"/>
+    <rect x="16" y="249" width="63" height="39" rx="4" fill="#967054" id="rect34-after"/>
+    <path d="M41 261v16l14-8z" fill="#f0f0f0" id="path34-after"/>
+    <text x="94" y="260" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="16" fill="#f1f1f1" id="text34-after">Playlist 3</text>
+    <text x="94" y="284" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="13" fill="#aaaaaa" id="text35-after">Private</text>
+    <path transform="translate(410,256)" d="M1 1h17v20l-8.5-5.5L1 21z" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" id="path35-after"/>
+    </g><rect x="0" y="365" width="451" height="1" fill="#535353" id="rect48"/>
+    <rect x="17.5" y="379.5" width="415" height="45" rx="9" fill="url(#nb)" stroke="#555" stroke-width="1" id="rect49"/>
+    <path d="M178 330.5v18M169 339.5h18" stroke="#aaaaaa" stroke-width="2" id="path49" transform="translate(0,62)"/>
+    <text x="199" y="407" font-family="Roboto, Arial, 'Liberation Sans', sans-serif" font-size="15.5" font-weight="700" fill="#f1f1f1" id="text49">New playlist</text>
+  </g>
+  <path transform="translate(1408,568)" d="M0 0V22L6 16L10 26L14 24L10 15H17Z" fill="#fff" stroke="#000" stroke-width="1" stroke-linejoin="round" id="path50"/>
+  <path d="M938 208C960 187 990 176.5 1025 176.5M1013 167L1025 176.5L1013 186" fill="none" stroke="#c4c4c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="arrow"/></svg>
