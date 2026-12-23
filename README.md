@@ -23,13 +23,11 @@ The extension collects no data and makes no network requests. It only runs on `w
 Requires Firefox 142 or later on desktop.
 
 The extension has been submitted to Mozilla's add-on store and is waiting to be published.
-Until then, the packages on the [Releases](../../releases) page are **not signed by Mozilla**,
-so regular Firefox can only load them temporarily:
+Until then, you can load it temporarily from the source code:
 
-1. Download the `.xpi` file from the latest release. If Firefox offers to install it, right-click
-   the link and choose **Save Link As...** instead.
-2. Open `about:debugging#/runtime/this-firefox`.
-3. Click **Load Temporary Add-on...** and pick the file.
+1. On this page, choose **Code** > **Download ZIP**, then unzip the file.
+2. Open `about:debugging#/runtime/this-firefox` in Firefox.
+3. Click **Load Temporary Add-on...** and pick `manifest.json` from the unzipped folder.
 4. Reload any open YouTube tabs.
 
 Firefox removes temporary add-ons when it restarts.
