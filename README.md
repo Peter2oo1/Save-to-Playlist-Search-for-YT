@@ -22,23 +22,22 @@ The extension collects no data and makes no network requests. It only runs on `w
 
 Requires Firefox 142 or later on desktop.
 
-The extension has been submitted to Mozilla's add-on store and is waiting to be published.
-Until then, you can load it temporarily from the source code:
-
-1. On this page, choose **Code** > **Download ZIP**, then unzip the file.
-2. Open `about:debugging#/runtime/this-firefox` in Firefox.
-3. Click **Load Temporary Add-on...** and pick `manifest.json` from the unzipped folder.
-4. Reload any open YouTube tabs.
-
-Firefox removes temporary add-ons when it restarts.
+Install it from **[Firefox Add-ons](https://addons.mozilla.org/firefox/addon/save-to-playlist-search-for-yt/)**,
+then reload any open YouTube tabs. Firefox keeps it up to date automatically.
 
 If the search box doesn't appear, open `about:addons`, select the extension, and check under
 **Permissions** that access to youtube.com is allowed.
 
 ## Build from source
 
-There is no build step and there are no dependencies. To run the code directly, load
-`manifest.json` with **Load Temporary Add-on...** as above. To make a package:
+There is no build step and there are no dependencies. To run the code directly:
+
+1. On this page, choose **Code** > **Download ZIP**, then unzip the file.
+2. Open `about:debugging#/runtime/this-firefox` in Firefox.
+3. Click **Load Temporary Add-on...** and pick `manifest.json` from the unzipped folder.
+4. Reload any open YouTube tabs.
+
+Firefox removes temporary add-ons when it restarts. To make a package:
 
 ```sh
 mkdir -p releases
